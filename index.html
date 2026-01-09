@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="title">
+        <h1>Flex Dashboard</h1>
+    </div>
+
+    <!-- Display One -->
+    <div class="display-container">
+        <div class="display flex-row justify-start" id="displayOne">
+            <p class="numbers one">1</p>
+            <p class="numbers two">2</p>
+            <p class="numbers three">3</p>
+        </div>
+    </div>
+    <div class="codeDisplay">
+        <p class="properties">flex-direction :</p>
+        <p id="directionCodeOne" class="options">row</p>
+        <p class="properties">justify-content :</p>
+        <p id="justifyCodeOne" class="options">flex-start</p>
+    </div>
+
+    <div class="controls">
+        <div class="flex-direction">
+            <h3>Flex Direction</h3>
+            <div class="btn-container">
+                <button id="btn-direction-row">Row</button>
+                <button id="btn-direction-column">Column</button>
+                <button id="btn-direction-row-reverse">Row Reverse</button>
+                <button id="btn-direction-column-reverse">Column Reverse</button>
+            </div>
+        </div>
+        <div class="justify-content">
+            <h3>Justify Content</h3>
+            <div class="btn-container">
+                <button id="btn-justify-start">Start</button>
+                <button id="btn-justify-center">Center</button>
+                <button id="btn-justify-end">End</button>
+                <button id="btn-justify-space-between">Space Between</button>
+                <button id="btn-justify-space-around">Space Around</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Display Two -->
+    <div class="display-container">
+        <div class="display flex-row flex-nowrap" id="displayTwo">
+            <p class="numbers one">1</p>
+            <p class="numbers two">2</p>
+            <p class="numbers three">3</p>
+            <p class="numbers four">4</p>
+            <p class="numbers five">5</p>
+            <p class="numbers six">6</p>
+            <p class="numbers seven">7</p>
+            <p class="numbers eight">8</p>
+            <p class="numbers nine">9</p>
+            <p class="numbers ten">10</p>
+        </div>
+    </div>
+    <div class="codeDisplay">
+        <p class="properties">flex-direction :</p>
+        <p id="directionCodeTwo" class="options">row</p>
+        <p class="properties">flex-wrap :</p>
+        <p id="wrapCodeTwo" class="options">nowrap</p>
+    </div>
+
+    <div class="controls">
+        <div class="flex-direction">
+            <h3>Flex Direction</h3>
+            <div class="btn-container">
+                <button id="btn-wrap-direction-row">Row</button>
+                <button id="btn-wrap-direction-column">Column</button>
+            </div>
+        </div>
+        <div class="flex-wrap">
+            <h3>Flex Wrap</h3>
+            <div class="btn-container">
+                <button id="btn-wrap-nowrap">No Wrap</button>
+                <button id="btn-wrap-wrap">Wrap</button>
+                <button id="btn-wrap-wrap-reverse">Wrap Reverse</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

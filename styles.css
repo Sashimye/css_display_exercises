@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: #32373a;
+    font-family: "inter", sans-serif;
+
+}
+
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    color: whitesmoke;
+    background-color: #23282b;
+}
+
+button {
+    color: rgb(200, 200, 200);
+    background-color: #555d62;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    padding: 5px 10px;
+    margin: 5px 0px;
+}
+
+/* Numbers */
+.numbers {
+    color: #35393C;
+    font-size: 30px;
+}
+
+.one { background-color: #397367; border-radius: 3px; }
+.two { background-color: #63CCCA; border-radius: 3px; }
+.three { background-color: #5DA399; border-radius: 3px; }
+.four { background-color: #94883a; border-radius: 3px; }
+.five { background-color: #d47120; border-radius: 3px; }
+.six { background-color: #de3ed1; border-radius: 3px; }
+.seven { background-color: #c42129; border-radius: 3px; }
+.eight { background-color: #9ef780; border-radius: 3px; }
+.nine { background-color: #397367; border-radius: 3px; }
+.ten { background-color: #5ebe2d; border-radius: 3px; }
+
+/* Universal class */
+
+.title {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.direction_btn, .items_btn {
+    background-color: #23282b;
+    border: none;
+}
+
+.display-container {
+    display: flex;
+    justify-content: center;
+}
+
+.display {
+    width: 80%;
+    border: 1px solid black;
+    border-radius: 3px;
+    display: flex;
+    height: 200px;
+    background-color: #23282b;
+}
+
+#displayTwo {
+    width: 80%;
+    box-sizing: border-box;
+}
+
+.codeDisplay {
+    display: flex;
+    padding-left: 10px;
+    gap: 10px;
+    margin: 10px 5px;
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: #23282b;
+}
+
+.properties {
+    color: whitesmoke;
+    background-color: #23282b;
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+
+.codeDisplay .options {
+    font-size: 20px;
+    height: 25px;
+    background-color: #565d64;
+    color: rgb(200, 200, 200);
+    margin: 5px 0px;
+    border-radius: 25px;
+    padding: 5px 10px;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    min-height: 100px;
+    margin: 0 5px 10px;
+}
+
+.flex-direction, .justify-content, .flex-wrap {
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 3px;
+    background-color: #23282b;
+    padding: 5px;
+}
+
+.btn-container {
+    background-color: #23282b;
+}
+
+/* Display One - Flex Direction */
+.flex-row { flex-direction: row; }
+.flex-column { flex-direction: column; }
+.flex-row-reverse { flex-direction: row-reverse; }
+.flex-column-reverse { flex-direction: column-reverse; }
+
+/* Display One - Justify Content */
+.justify-start { justify-content: flex-start; }
+.justify-center { justify-content: center; }
+.justify-end { justify-content: flex-end; }
+.justify-space-between { justify-content: space-between; }
+.justify-space-around { justify-content: space-around; }
+
+/* Display Two - Flex Wrap */
+
+.flex-nowrap { flex-wrap: nowrap; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-wrap-reverse { flex-wrap: wrap-reverse; }
