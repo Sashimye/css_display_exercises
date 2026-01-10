@@ -1,4 +1,4 @@
-* {
+ * {
     padding: 0;
     margin: 0;
     background-color: #32373a;
@@ -33,6 +33,14 @@ button {
     font-size: 30px;
 }
 
+.wrap {
+    width: 200px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .one { background-color: #397367; border-radius: 3px; }
 .two { background-color: #63CCCA; border-radius: 3px; }
 .three { background-color: #5DA399; border-radius: 3px; }
@@ -64,17 +72,18 @@ button {
 }
 
 .display {
-    width: 80%;
+    width: 100%;
     border: 1px solid black;
-    border-radius: 3px;
     display: flex;
     height: 200px;
     background-color: #23282b;
 }
 
 #displayTwo {
-    width: 80%;
+    width: 100%;
     box-sizing: border-box;
+    justify-content: flex-start;
+    align-content: flex-start;
 }
 
 .codeDisplay {
